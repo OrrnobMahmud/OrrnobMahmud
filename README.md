@@ -27,10 +27,4 @@
 
 ### 📊 GitHub Stats:
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=orrnobmahmud&theme=algolia&layout=compact" alt="Top Langs"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=orrnobmahmud&show_icons=true&theme=algolia" alt="orrnobmahmud's GitHub Stats"/>
-</p>
+[![Orrnobs's GitHub stats](https://github-stats-extended.vercel.app/api?username=orrnobmahmud)](https://github.com/stats-organization/github-stats-extended)
