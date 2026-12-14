@@ -11,7 +11,7 @@
 - **Python & Java**
 
 ### 👨‍💻 All of my projects are available at:
-- [https://orrnobmahmud.com/](https://orrnobmahmud.com/)
+- [https://orrnobmahmudseo.com/](https://orrnobmahmudseo.com/)
 
 ### 📫 How to reach me:
 - **orrnobmahmud@gmail.com**
